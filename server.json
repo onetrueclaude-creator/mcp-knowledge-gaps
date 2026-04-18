@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.onetrueclaude-creator/mcp-knowledge-gaps",
+  "description": "Find what your knowledge base mentions but doesn't actually explain.",
+  "repository": {
+    "url": "https://github.com/onetrueclaude-creator/mcp-knowledge-gaps",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mcp-knowledge-gaps",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "KNOWLEDGE_GAPS_LICENSE",
+          "description": "Pro license JWT (optional). Unlocks premium features. See README.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
